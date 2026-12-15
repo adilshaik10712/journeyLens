@@ -1,0 +1,6 @@
+{
+  "name": "JourneyLens",
+  "description": "AI-powered e-commerce customer journey friction detection, abandonment risk prediction, NLP feedback intelligence, and recovery assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
